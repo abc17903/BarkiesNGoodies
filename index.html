@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Barkies N Goodies | Premium TCM-Inspired Dog Treats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<header id="header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">𖤓</span>
+      <span class="logo-text">Barkies <em>N</em> Goodies</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="tcvm.html">TCVM</a></li>
+      <li><a href="blog.html">Journal</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="tcvm.html">TCVM</a>
+    <a href="blog.html">Journal</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart <span id="cartCountMobile">0</span></a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grain"></div>
+    <div class="hero-circle c1"></div>
+    <div class="hero-circle c2"></div>
+    <div class="hero-circle c3"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Toronto · Est. with Love</p>
+    <h1 class="hero-title">
+      <span class="hero-title-1">Where Ancient</span>
+      <span class="hero-title-2"><em>Wisdom</em> Meets</span>
+      <span class="hero-title-3">Modern Tails</span>
+    </h1>
+    <p class="hero-desc">TCM-inspired, air-dried treats and supplements crafted in small batches — because your pup deserves food as medicine.</p>
+    <div class="hero-cta">
+      <a href="shop.html" class="btn btn-primary">Shop the Collection</a>
+      <a href="tcvm.html" class="btn btn-ghost">Learn TCVM →</a>
+    </div>
+    <p class="hero-tagline">❝ Love Barks Louder ❞</p>
+  </div>
+  <div class="hero-paw">🐾</div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust-bar">
+  <div class="trust-item">
+    <span class="trust-icon">🌿</span>
+    <span>Single-Ingredient</span>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <span class="trust-icon">✦</span>
+    <span>Human-Grade</span>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <span class="trust-icon">🌱</span>
+    <span>No Additives</span>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <span class="trust-icon">⚕</span>
+    <span>TCM-Inspired</span>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <span class="trust-icon">🇨🇦</span>
+    <span>Made in Canada</span>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section products-section" id="featured">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Bestsellers</p>
+      <h2 class="section-title">Crafted for <em>Well-Being</em></h2>
+      <p class="section-sub">Rooted in the wisdom of Hong Kong's herbal soup culture. Every treat is a functional bite.</p>
+    </div>
+    <div class="products-grid" id="featuredGrid">
+      <!-- injected by JS -->
+    </div>
+    <div class="section-cta">
+      <a href="shop.html" class="btn btn-outline">View Full Collection</a>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY SPLIT -->
+<section class="philosophy">
+  <div class="philosophy-text">
+    <p class="section-eyebrow">Our Story</p>
+    <h2>Food as <em>Medicine</em>,<br>Crafted with Heart</h2>
+    <p>Rooted in the rich traditions of Hong Kong's soup and herbal food culture, Barkies N Goodies blends time-honored Traditional Chinese Medicine (TCM) principles with premium, air-dried ingredients to support your pup's well-being from the inside out.</p>
+    <p>Every treat is made in small batches — never rushed, never artificial. Because your dog's health is as important to us as it is to you.</p>
+    <a href="tcvm.html" class="btn btn-primary">Explore TCVM Philosophy</a>
+  </div>
+  <div class="philosophy-visual">
+    <div class="philosophy-card">
+      <div class="philo-badge">TCM</div>
+      <div class="philo-elements">
+        <div class="el" data-el="wood">木 Wood</div>
+        <div class="el" data-el="fire">火 Fire</div>
+        <div class="el" data-el="earth">土 Earth</div>
+        <div class="el" data-el="metal">金 Metal</div>
+        <div class="el" data-el="water">水 Water</div>
+      </div>
+      <p class="philo-note">The Five Elements guide our formulations</p>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="section collections-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Collections</p>
+      <h2 class="section-title">Find the Right <em>Balance</em></h2>
+    </div>
+    <div class="collections-grid">
+      <a href="shop.html?cat=herbal" class="collection-card">
+        <div class="collection-bg bg-herbal"></div>
+        <div class="collection-info">
+          <h3>Asian Herbal Treats</h3>
+          <p>TCM-inspired blends for holistic wellness</p>
+          <span class="collection-cta">Shop Now →</span>
+        </div>
+      </a>
+      <a href="shop.html?cat=single" class="collection-card">
+        <div class="collection-bg bg-single"></div>
+        <div class="collection-info">
+          <h3>Single-Protein Jerky</h3>
+          <p>Pure, novel proteins for sensitive pups</p>
+          <span class="collection-cta">Shop Now →</span>
+        </div>
+      </a>
+      <a href="shop.html?cat=supplements" class="collection-card">
+        <div class="collection-bg bg-supp"></div>
+        <div class="collection-info">
+          <h3>Superfoods & Supplements</h3>
+          <p>Powders and toppers for daily nourishment</p>
+          <span class="collection-cta">Shop Now →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Reviews</p>
+      <h2 class="section-title">Happy <em>Tails</em></h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"My dog has food sensitivities and the kangaroo jerky is the only treat she doesn't react to. She absolutely goes wild for it!"</p>
+        <span class="reviewer">— Sarah M., Toronto</span>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"Love that these are inspired by TCM. The mushroom treats helped with my senior pup's energy levels. Will reorder forever."</p>
+        <span class="reviewer">— Karen L., Markham</span>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"The Blue Spirulina powder has made such a difference in my dog's coat. You can tell these are made with actual care and knowledge."</p>
+        <span class="reviewer">— James T., Vancouver</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-inner">
+      <p class="section-eyebrow">Stay Connected</p>
+      <h2>Join the <em>Pack</em></h2>
+      <p>TCM tips, new arrivals, and exclusive offers for your fur family.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="your@email.com" required/>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-note">No spam. Unsubscribe anytime. 🐾</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">𖤓</span>
+        <span class="logo-text">Barkies <em>N</em> Goodies</span>
+      </div>
+      <p>Premium TCM-inspired treats handcrafted in small batches for dogs who deserve the best.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/barkiesngoodies/" target="_blank" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-nav">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html?cat=herbal">Asian Herbal Treats</a></li>
+        <li><a href="shop.html?cat=single">Single-Protein Jerky</a></li>
+        <li><a href="shop.html?cat=supplements">Superfoods</a></li>
+        <li><a href="shop.html">All Products</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="tcvm.html">What is TCVM?</a></li>
+        <li><a href="tcvm.html#five-elements">Five Elements</a></li>
+        <li><a href="blog.html">Journal</a></li>
+        <li><a href="tcvm.html#quiz">Find Your Pup's Element</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Barkies N Goodies. All rights reserved. Made with 🐾 in Toronto.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

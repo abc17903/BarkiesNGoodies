@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Journal | Barkies N Goodies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header id="header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">𖤓</span>
+      <span class="logo-text">Barkies <em>N</em> Goodies</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="tcvm.html">TCVM</a></li>
+      <li><a href="blog.html" class="active">Journal</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="tcvm.html">TCVM</a>
+    <a href="blog.html">Journal</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart <span id="cartCountMobile">0</span></a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">Holistic Pet Wellness</p>
+    <h1>The <em>Journal</em></h1>
+    <p>Tips, recipes, TCM wisdom, and stories from our community.</p>
+  </div>
+</section>
+
+<section class="section blog-section">
+  <div class="container">
+    <!-- Featured Post -->
+    <article class="blog-featured">
+      <div class="blog-featured-meta">
+        <span class="blog-tag">TCVM</span>
+        <span class="blog-date">December 2024</span>
+      </div>
+      <h2><em>What Does Your Dog's Coat Tell You?</em><br>A TCM Perspective</h2>
+      <p>In Traditional Chinese Medicine, the condition of the skin and coat reflects the health of the Lung organ system — the Metal element. A dull, dry, or flaky coat isn't just a grooming issue; it's a signal from within. Here's what your dog might be telling you and how food therapy can help...</p>
+      <a href="#" class="btn btn-outline">Read More →</a>
+    </article>
+
+    <!-- Blog Grid -->
+    <div class="blog-grid" id="blogGrid">
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-1"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Nutrition</span>
+          <h3>The Power of Mushrooms in TCVM Food Therapy</h3>
+          <p>Medicinal mushrooms have been used in TCM for millennia. From reishi to shiitake, here's how they support your dog's immune system, energy, and organ health.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-2"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Guide</span>
+          <h3>Is Your Dog a Yin or Yang Type?</h3>
+          <p>Understanding your dog's energetic constitution is the first step to building a truly holistic diet. Learn how to read the signs and choose the right foods.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-3"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Ingredients</span>
+          <h3>Why We Use Kangaroo as a Novel Protein</h3>
+          <p>Kangaroo is more than just hypoallergenic — in TCM, it's considered a warm protein that tonifies Qi and supports Yang energy. Perfect for cold, low-energy dogs.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-4"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Wellness</span>
+          <h3>Tear Stains: The TCM Root Cause (and How to Address It)</h3>
+          <p>Tear staining is often dismissed as cosmetic, but in TCM it points to Liver Qi stagnation and Blood deficiency. Our Duckie Munch treat was formulated with this in mind.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-5"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Seasons</span>
+          <h3>Feeding Through the Seasons: A TCVM Calendar</h3>
+          <p>Each season corresponds to an element and organ system. Here's how to rotate proteins and foods to support your dog's body naturally as the year changes.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-img blog-img-6"></div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Story</span>
+          <h3>Our Hong Kong Roots: The Soup Culture Behind Our Treats</h3>
+          <p>Barkies N Goodies was born from a deep love of Hong Kong's herbal and tong sui culture — the tradition of nourishing soups that have sustained generations. Here's our origin story.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">𖤓</span>
+        <span class="logo-text">Barkies <em>N</em> Goodies</span>
+      </div>
+      <p>Premium TCM-inspired treats handcrafted in small batches.</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html?cat=herbal">Asian Herbal Treats</a></li>
+        <li><a href="shop.html?cat=single">Single-Protein Jerky</a></li>
+        <li><a href="shop.html?cat=supplements">Superfoods</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="tcvm.html">What is TCVM?</a></li>
+        <li><a href="blog.html">Journal</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Barkies N Goodies. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

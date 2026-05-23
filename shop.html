@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shop | Barkies N Goodies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header id="header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">𖤓</span>
+      <span class="logo-text">Barkies <em>N</em> Goodies</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="tcvm.html">TCVM</a></li>
+      <li><a href="blog.html">Journal</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="tcvm.html">TCVM</a>
+    <a href="blog.html">Journal</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart <span id="cartCountMobile">0</span></a>
+  </div>
+</header>
+
+<section class="page-hero shop-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">Our Collection</p>
+    <h1>The <em>Apothecary</em></h1>
+    <p>Premium, functional treats. Single ingredients. Ancient wisdom.</p>
+  </div>
+</section>
+
+<section class="shop-layout">
+  <aside class="shop-sidebar">
+    <div class="filter-group">
+      <h4>Collections</h4>
+      <label class="filter-item"><input type="radio" name="cat" value="all" checked/> All Products</label>
+      <label class="filter-item"><input type="radio" name="cat" value="herbal"/> Asian Herbal Treats</label>
+      <label class="filter-item"><input type="radio" name="cat" value="single"/> Single-Protein Jerky</label>
+      <label class="filter-item"><input type="radio" name="cat" value="supplements"/> Superfoods & Supplements</label>
+    </div>
+    <div class="filter-group">
+      <h4>Health Goal</h4>
+      <label class="filter-item"><input type="checkbox" name="goal" value="joint"/> Joint Support</label>
+      <label class="filter-item"><input type="checkbox" name="goal" value="coat"/> Coat & Skin</label>
+      <label class="filter-item"><input type="checkbox" name="goal" value="digestion"/> Digestion</label>
+      <label class="filter-item"><input type="checkbox" name="goal" value="allergy"/> Allergy-Friendly</label>
+      <label class="filter-item"><input type="checkbox" name="goal" value="energy"/> Energy & Vitality</label>
+      <label class="filter-item"><input type="checkbox" name="goal" value="senior"/> Senior Support</label>
+    </div>
+    <div class="filter-group">
+      <h4>TCM Element</h4>
+      <label class="filter-item el-filter wood"><input type="checkbox" name="elem" value="wood"/> 木 Wood</label>
+      <label class="filter-item el-filter fire"><input type="checkbox" name="elem" value="fire"/> 火 Fire</label>
+      <label class="filter-item el-filter earth"><input type="checkbox" name="elem" value="earth"/> 土 Earth</label>
+      <label class="filter-item el-filter metal"><input type="checkbox" name="elem" value="metal"/> 金 Metal</label>
+      <label class="filter-item el-filter water"><input type="checkbox" name="elem" value="water"/> 水 Water</label>
+    </div>
+  </aside>
+
+  <main class="shop-main">
+    <div class="shop-toolbar">
+      <p class="product-count" id="productCount">Showing all products</p>
+      <select class="sort-select" id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+    <div class="products-grid shop-grid" id="shopGrid">
+      <!-- injected by JS -->
+    </div>
+  </main>
+</section>
+
+<!-- Product Modal -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="product-modal" id="productModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">𖤓</span>
+        <span class="logo-text">Barkies <em>N</em> Goodies</span>
+      </div>
+      <p>Premium TCM-inspired treats handcrafted in small batches.</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html?cat=herbal">Asian Herbal Treats</a></li>
+        <li><a href="shop.html?cat=single">Single-Protein Jerky</a></li>
+        <li><a href="shop.html?cat=supplements">Superfoods</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="tcvm.html">What is TCVM?</a></li>
+        <li><a href="blog.html">Journal</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Barkies N Goodies. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

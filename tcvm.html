@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TCVM Education | Barkies N Goodies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header id="header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">𖤓</span>
+      <span class="logo-text">Barkies <em>N</em> Goodies</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="tcvm.html" class="active">TCVM</a></li>
+      <li><a href="blog.html">Journal</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="tcvm.html">TCVM</a>
+    <a href="blog.html">Journal</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart <span id="cartCountMobile">0</span></a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero tcvm-hero">
+  <div class="tcvm-hero-bg">
+    <div class="tcvm-circle tc1"></div>
+    <div class="tcvm-circle tc2"></div>
+  </div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">Traditional Chinese Veterinary Medicine</p>
+    <h1>Ancient Wisdom,<br><em>Modern Healing</em></h1>
+    <p>Understanding how 3,000-year-old holistic principles guide your dog's nutrition and wellness.</p>
+  </div>
+</section>
+
+<!-- WHAT IS TCVM -->
+<section class="section tcvm-intro">
+  <div class="container tcvm-intro-grid">
+    <div>
+      <p class="section-eyebrow">The Foundation</p>
+      <h2>What is <em>TCVM?</em></h2>
+      <p>Traditional Chinese Veterinary Medicine (TCVM) is a holistic approach to animal health with roots stretching back over 3,000 years. It views the body not as a collection of isolated parts, but as an interconnected system where physical, emotional, and environmental factors all influence wellness.</p>
+      <p>At its core, TCVM operates on the belief that health is the state of balance — and disease is the result of imbalance. Rather than simply treating symptoms, TCVM seeks to understand and address the root cause.</p>
+      <p>At Barkies N Goodies, every recipe is inspired by these principles. We believe <strong>let food be their medicine</strong> — each ingredient chosen for its functional properties aligned with TCVM food therapy.</p>
+    </div>
+    <div class="tcvm-principles">
+      <div class="principle-card">
+        <div class="principle-icon">☯</div>
+        <h4>Yin & Yang</h4>
+        <p>The balance of opposing energies — cold and warm, dark and light — governs every aspect of health.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">氣</div>
+        <h4>Qi (Life Force)</h4>
+        <p>The vital energy flowing through the body. Strong Qi means vitality; depleted Qi leads to illness.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">⬟</div>
+        <h4>Five Elements</h4>
+        <p>Wood, Fire, Earth, Metal, Water — a framework linking organs, emotions, seasons, and foods.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">♨</div>
+        <h4>Food Therapy</h4>
+        <p>Each food has a thermal nature and flavor that nourishes specific organs and corrects imbalances.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIVE ELEMENTS INTERACTIVE -->
+<section class="section five-elements-section" id="five-elements">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Interactive Guide</p>
+      <h2>The Five <em>Elements</em></h2>
+      <p class="section-sub">Click each element to explore its organ system, season, emotions, and recommended foods.</p>
+    </div>
+
+    <div class="elements-interactive">
+      <!-- Pentagram SVG -->
+      <div class="pentagon-wrap">
+        <svg class="pentagon-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <!-- Cycle arrows -->
+          <circle cx="200" cy="200" r="130" fill="none" stroke="rgba(160,130,90,0.15)" stroke-width="1" stroke-dasharray="4,6"/>
+          <!-- Lines generating cycle -->
+          <line x1="200" y1="62" x2="338" y2="264" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+          <line x1="338" y1="264" x2="120" y2="264" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+          <line x1="120" y1="264" x2="62" y2="112" stroke="rgba(160,130,90,0.2)" stroke-width="1"/> 
+          <line x1="62" y1="112" x2="338" y2="112" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+          <line x1="338" y1="112" x2="200" y2="338" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+          <line x1="200" y1="338" x2="62" y2="264" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+          <line x1="62" y1="264" x2="338" y2="264" stroke="rgba(160,130,90,0.2)" stroke-width="1"/>
+        </svg>
+        <!-- Element Nodes -->
+        <button class="el-node" data-el="wood" style="top:2%;left:50%;transform:translateX(-50%)">
+          <span class="el-char">木</span><span class="el-name">Wood</span>
+        </button>
+        <button class="el-node" data-el="fire" style="top:28%;right:4%">
+          <span class="el-char">火</span><span class="el-name">Fire</span>
+        </button>
+        <button class="el-node" data-el="earth" style="bottom:10%;right:18%">
+          <span class="el-char">土</span><span class="el-name">Earth</span>
+        </button>
+        <button class="el-node" data-el="metal" style="bottom:10%;left:18%">
+          <span class="el-char">金</span><span class="el-name">Metal</span>
+        </button>
+        <button class="el-node" data-el="water" style="top:28%;left:4%">
+          <span class="el-char">水</span><span class="el-name">Water</span>
+        </button>
+      </div>
+
+      <!-- Detail Panel -->
+      <div class="element-detail" id="elementDetail">
+        <div class="el-detail-placeholder">
+          <div class="el-placeholder-icon">⬟</div>
+          <p>Select an element to explore its properties</p>
+        </div>
+        <div class="el-detail-content hidden" id="elContent">
+          <div class="el-detail-header">
+            <span class="el-detail-char" id="elChar"></span>
+            <div>
+              <h3 id="elTitle"></h3>
+              <span class="el-detail-season" id="elSeason"></span>
+            </div>
+          </div>
+          <div class="el-detail-grid">
+            <div class="el-detail-block">
+              <h5>Organ System</h5>
+              <p id="elOrgans"></p>
+            </div>
+            <div class="el-detail-block">
+              <h5>Emotion</h5>
+              <p id="elEmotion"></p>
+            </div>
+            <div class="el-detail-block">
+              <h5>Flavor</h5>
+              <p id="elFlavor"></p>
+            </div>
+            <div class="el-detail-block">
+              <h5>Signs of Imbalance</h5>
+              <p id="elImbalance"></p>
+            </div>
+          </div>
+          <div class="el-foods">
+            <h5>Recommended Foods for Dogs</h5>
+            <div class="el-food-tags" id="elFoods"></div>
+          </div>
+          <div class="el-products-teaser" id="elProducts"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YIN YANG FOOD CHART -->
+<section class="section food-thermal">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Food Therapy</p>
+      <h2>Thermal <em>Nature</em> of Foods</h2>
+      <p class="section-sub">In TCM, every food has a thermal nature. Matching food energy to your dog's constitution is key to balance.</p>
+    </div>
+    <div class="thermal-chart">
+      <div class="thermal-col cold">
+        <div class="thermal-label">❄ Cold / Cool</div>
+        <p class="thermal-desc">Reduces heat, inflammation, and excess Yang energy</p>
+        <div class="thermal-foods">
+          <span>Duck</span><span>Rabbit</span><span>Spirulina</span><span>Kelp</span><span>Watermelon</span><span>Cucumber</span>
+        </div>
+        <p class="thermal-use">Best for: Hot dogs, inflamed skin, panting, restlessness</p>
+      </div>
+      <div class="thermal-col neutral">
+        <div class="thermal-label">◎ Neutral</div>
+        <p class="thermal-desc">Balances all constitutions; safe year-round</p>
+        <div class="thermal-foods">
+          <span>Beef</span><span>Pork</span><span>Salmon</span><span>Mushroom</span><span>Carrot</span><span>Sweet potato</span>
+        </div>
+        <p class="thermal-use">Best for: Most dogs; ideal for daily feeding</p>
+      </div>
+      <div class="thermal-col warm">
+        <div class="thermal-label">🔥 Warm / Hot</div>
+        <p class="thermal-desc">Warms the body, boosts Yang energy and circulation</p>
+        <div class="thermal-foods">
+          <span>Kangaroo</span><span>Venison</span><span>Chicken</span><span>Alligator</span><span>Ginger</span><span>Turmeric</span>
+        </div>
+        <p class="thermal-use">Best for: Cold dogs, low energy, poor circulation, seniors</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELEMENT QUIZ -->
+<section class="section quiz-section" id="quiz">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Interactive Quiz</p>
+      <h2>Discover Your Pup's <em>Element</em></h2>
+      <p class="section-sub">Answer a few simple questions and we'll suggest the best treats for your dog's constitution.</p>
+    </div>
+
+    <div class="quiz-wrapper" id="quizWrapper">
+      <div class="quiz-progress">
+        <div class="quiz-progress-bar" id="quizBar"></div>
+      </div>
+      <div class="quiz-question-wrap" id="quizQuestions">
+        <!-- injected by JS -->
+      </div>
+      <div class="quiz-result hidden" id="quizResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TCM GLOSSARY -->
+<section class="section glossary-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Reference</p>
+      <h2>TCM <em>Glossary</em></h2>
+    </div>
+    <div class="glossary-grid">
+      <div class="glossary-item">
+        <h4>Qi (氣)</h4>
+        <p>The vital energy or life force that flows through all living beings. Good health requires strong, freely flowing Qi.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Yin & Yang</h4>
+        <p>Complementary opposing forces: Yin is cool, dark, and restorative; Yang is warm, active, and energizing. Health requires balance.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Jing (精)</h4>
+        <p>Essence — the fundamental substance that determines vitality, growth, and reproduction. Stored in the Kidneys.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Shen (神)</h4>
+        <p>Spirit or mind. In dogs, strong Shen shows as bright eyes, alertness, and an engaged personality.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Zang-Fu</h4>
+        <p>The organ systems in TCM, which have broader energetic functions beyond the Western anatomical view.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Food Therapy</h4>
+        <p>Using food as medicine — selecting ingredients based on their thermal nature, flavor, and organ affinity to restore balance.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Constitution</h4>
+        <p>A dog's inherent nature and tendencies — determined by genetics, environment, and Jing — which guides dietary choices.</p>
+      </div>
+      <div class="glossary-item">
+        <h4>Meridians</h4>
+        <p>Pathways through which Qi flows in the body. Each organ system corresponds to a meridian that can be influenced by food and acupuncture.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tcvm-cta">
+  <div class="container">
+    <h2>Ready to Nourish from the <em>Inside Out?</em></h2>
+    <p>Browse our TCM-inspired collection and find the right treats for your pup's constitution.</p>
+    <a href="shop.html" class="btn btn-primary">Shop the Apothecary</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">𖤓</span>
+        <span class="logo-text">Barkies <em>N</em> Goodies</span>
+      </div>
+      <p>Premium TCM-inspired treats handcrafted in small batches.</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html?cat=herbal">Asian Herbal Treats</a></li>
+        <li><a href="shop.html?cat=single">Single-Protein Jerky</a></li>
+        <li><a href="shop.html?cat=supplements">Superfoods</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="tcvm.html">What is TCVM?</a></li>
+        <li><a href="blog.html">Journal</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Barkies N Goodies. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact | Barkies N Goodies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header id="header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">𖤓</span>
+      <span class="logo-text">Barkies <em>N</em> Goodies</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="tcvm.html">TCVM</a></li>
+      <li><a href="blog.html">Journal</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="tcvm.html">TCVM</a>
+    <a href="blog.html">Journal</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart <span id="cartCountMobile">0</span></a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow">We'd Love to Hear From You</p>
+    <h1><em>Get in Touch</em></h1>
+    <p>Questions about your pup's constitution, an order, or just want to share a tail-wagging story? We're here.</p>
+  </div>
+</section>
+
+<section class="section contact-section">
+  <div class="container contact-grid">
+    <div class="contact-form-wrap">
+      <h2>Send Us a <em>Message</em></h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Your name" required/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Your Dog's Name (optional)</label>
+          <input type="text" placeholder="What's your pup called?"/>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select>
+            <option>General Inquiry</option>
+            <option>Order Question</option>
+            <option>TCVM / Nutrition Advice</option>
+            <option>Wholesale / Partnership</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <div class="form-success hidden" id="formSuccess">
+          <span>🐾</span>
+          <p>Thank you! We'll be in touch within 1–2 business days.</p>
+        </div>
+      </form>
+    </div>
+
+    <div class="contact-info">
+      <h2>Other <em>Ways to Reach Us</em></h2>
+      <div class="contact-info-items">
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>Toronto, Ontario, Canada<br/>Ships Canada-wide</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📸</div>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/barkiesngoodies/" target="_blank">@barkiesngoodies</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">⏱</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>We reply within 1–2 business days</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-note">
+        <p><strong>Looking for TCVM nutrition advice?</strong> Visit our <a href="tcvm.html">TCVM Education</a> page or use our <a href="tcvm.html#quiz">Element Quiz</a> to get personalized treat recommendations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Quick Answers</p>
+      <h2>Frequently Asked <em>Questions</em></h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-question">Are your treats safe for cats too?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Several of our treats are suitable for cats, including our kangaroo jerky, alligator fillets, and Blue Spirulina powder. Always check each product's description for species suitability. When in doubt, start with a small amount.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Are the ingredients human-grade?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Yes! We use only human-grade ingredients sourced from local Canadian farms and inspected abattoirs. Specialty proteins like kangaroo and alligator are ethically imported. All products are antibiotic- and hormone-free.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How are your treats made?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Our treats are crafted in small batches using air-drying and dehydration methods that preserve nutrients better than high-heat cooking. We never use artificial preservatives, additives, or fillers.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do you ship across Canada?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Yes, we ship Canada-wide! Shipping is calculated at checkout based on your location. Orders over a certain threshold qualify for free shipping — check our shipping page for current details.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What does TCM / TCVM mean for my dog?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Traditional Chinese Veterinary Medicine (TCVM) applies ancient Chinese healing principles to animals. It views the body as an interconnected system and uses food, herbs, and other modalities to restore balance. Our treats are formulated with these principles in mind — each ingredient chosen for its functional properties. Visit our <a href="tcvm.html">TCVM page</a> to learn more.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">My dog has allergies — which treats are safest?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>We recommend our novel protein options: Kangaroo Jerky and Alligator Fillets are hypoallergenic single-ingredient treats ideal for elimination diets. Our Mushroom treats are also a great plant-based option. Always consult your vet if your dog has severe allergies.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How do I know which treats are right for my dog?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Try our <a href="tcvm.html#quiz">Five Element Quiz</a> on the TCVM page! It asks a few questions about your dog's temperament, physical traits, and health concerns, then recommends the most suitable treats based on their TCM constitution.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do you offer wholesale or bulk pricing?<span class="faq-arrow">↓</span></button>
+        <div class="faq-answer">
+          <p>Yes! We work with select pet boutiques, holistic vets, and wellness centres. Please use the contact form above and select "Wholesale / Partnership" as the subject, and we'll get back to you with details.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">𖤓</span>
+        <span class="logo-text">Barkies <em>N</em> Goodies</span>
+      </div>
+      <p>Premium TCM-inspired treats handcrafted in small batches.</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="shop.html?cat=herbal">Asian Herbal Treats</a></li>
+        <li><a href="shop.html?cat=single">Single-Protein Jerky</a></li>
+        <li><a href="shop.html?cat=supplements">Superfoods</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="tcvm.html">What is TCVM?</a></li>
+        <li><a href="blog.html">Journal</a></li>
+      </ul>
+    </div>
+    <div class="footer-nav">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Barkies N Goodies. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
